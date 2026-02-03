@@ -1,0 +1,9 @@
+.nav-link:hover {
+    background-color: #495057;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+main {
+    transition: all 0.3s;
+}
